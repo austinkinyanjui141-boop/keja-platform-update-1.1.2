@@ -1,0 +1,27 @@
+name = "keja-platform"
+main = "worker/index.ts"
+compatibility_date = "2026-02-01"
+workers_dev = false
+
+[[routes]]
+pattern = "keja.streamhubs.xyz"
+custom_domain = true
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*", "/robots.txt", "/sitemap.xml", "/googlecf3dccd0c977b2be.html"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "keja-db"
+database_id = "68166c9e-0377-43cf-8865-2568bfe039e7"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "keja-images"
+
+[vars]
+APP_ENV = "production"

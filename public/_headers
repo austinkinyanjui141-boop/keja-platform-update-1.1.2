@@ -1,0 +1,20 @@
+/dashboard
+  X-Robots-Tag: noindex, nofollow
+
+/dashboard/*
+  X-Robots-Tag: noindex, nofollow
+
+/admin
+  X-Robots-Tag: noindex, nofollow
+
+/login
+  X-Robots-Tag: noindex, follow
+
+/register
+  X-Robots-Tag: noindex, follow
+
+/favourites
+  X-Robots-Tag: noindex, nofollow
+
+/notifications
+  X-Robots-Tag: noindex, nofollow

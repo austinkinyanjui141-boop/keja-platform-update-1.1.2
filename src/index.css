@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { @apply border-ink/10; }
+  html { scroll-behavior: smooth; }
+  body { @apply m-0 bg-cream font-sans text-ink antialiased; }
+  button, a { -webkit-tap-highlight-color: transparent; }
+  ::selection { @apply bg-coral text-white; }
+}
+@layer components {
+  .eyebrow { @apply mb-3 text-xs font-extrabold uppercase tracking-[.2em] text-leaf dark:text-[#7bc49e]; }
+  .section-title { @apply font-display text-4xl leading-tight sm:text-5xl; }
+}
